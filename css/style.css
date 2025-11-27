@@ -1,0 +1,15 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+ol li {
+    color: aliceblue;
+    font-size: 15px;
+    font-family: monospace;
+    padding: 5px;
+}
+
+ol {
+    margin: 5px 5px;
+}
